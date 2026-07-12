@@ -1,4 +1,8 @@
 package com.fglannaweb.sistemanotificacaoeventoscorporativos.repositories;
 
-public interface UsuarioRepository {
+import com.fglannaweb.sistemanotificacaoeventoscorporativos.model.Usuario;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface UsuarioRepository extends JpaRepository<Usuario,Long> {
+
 }
